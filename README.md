@@ -24,7 +24,6 @@ To publish, upload the folder as it is to any static host (GitHub Pages, for exa
 | `index.html` | all text: hero, about, research interests, publications, footer |
 | `css/style.css` | layout, colours for light and dark, the spotlights |
 | `js/main.js` | colour-mode button and the rotation of the spotlights |
-| `img/portrait.jpg` | the picture on the first screen (wide windows only) |
 
 ## Light and dark mode
 
@@ -37,8 +36,6 @@ browser (`localStorage`, key `mode`); going back to Auto clears it.
 - Text: edit `index.html`. A new publication: copy one `<li class="pub">` block.
 - Colours: the variables at the top of `css/style.css`, once under `:root` (light) and once under
   `html[data-mode="dark"]`. `--y`, `--r`, `--b` are the spotlight colours and `--light` is their strength.
-- Picture: replace `img/portrait.jpg` (a file about 1400 px tall or more stays sharp). Its width, the fades of its
-  edges (`mask-image`) and which part is shown (`object-position`) are in the `.portrait` rules of `css/style.css`.
 - Spotlight size and position: the `.lights-ring` rules in `css/style.css`.
 - Rotation speed: `DEG_PER_PX` in `js/main.js` (0.09 is one full turn every 4000 px of scrolling).
   With "reduce motion" set in the system the spotlights stay still.
