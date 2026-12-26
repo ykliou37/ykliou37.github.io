@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yun-Ke Liou | Academic Profile</title>
+<meta name="description" content="Yun-Ke Liou — Chemical Engineering Ph.D. candidate at Purdue University. Multiscale simulation, machine learning, and agentic workflows for engineering decision-making.">
+<meta name="theme-color" content="#fafaf8" id="themeColor">
+<!-- Colour mode before first paint: the saved choice (auto, light, dark), else the system setting. -->
+<script>
+(function () {
+  var r = document.documentElement, pref = "auto";
+  try { pref = localStorage.getItem("mode") || "auto"; } catch (e) {}
+  var m = /[?&]mode=(auto|light|dark)/.exec(location.search); if (m) pref = m[1];
+  r.className += " js"; r.setAttribute("data-pref", pref);
+  r.setAttribute("data-mode", pref === "auto" ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : pref);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Background for the whole page: three spotlights (yellow, red, blue) that turn as the page scrolls. -->
+<div class="lights" aria-hidden="true"><div class="lights-ring" id="lights"><i class="y"></i><i class="r"></i><i class="b"></i></div></div>
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="#top">Yun-Ke Liou</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="https://scholar.google.com/citations?user=2ipsSm0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a href="https://github.com/ykliou37" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <button class="mode-btn" id="modeBtn" type="button" title="Colour mode">
+    <svg class="i-auto" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg>
+    <svg class="i-light" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6" fill="currentColor"/><path d="M10 1.5v3M10 15.5v3M1.5 10h3M15.5 10h3M4 4l2.1 2.1M13.9 13.9L16 16M4 16l2.1-2.1M13.9 6.1L16 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <svg class="i-dark" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7z" fill="currentColor"/></svg>
+    <span id="modeLabel">Auto</span>
+  </button>
+    </div>
+  </nav>
+</header>
+
+<main id="top" class="wrap">
+  <!-- ============================== HERO ============================== -->
+  <section class="hero" aria-labelledby="name">
+    <figure class="portrait"><img src="img/portrait.jpg" alt="Yun-Ke Liou standing on a sand dune"></figure>
+    <p class="kicker">Chemical Engineering Ph.D. Candidate &nbsp;·&nbsp; Purdue University</p>
+    <h1 id="name">Yun-Ke Liou</h1>
+    <p class="tagline">Physics-based modeling and artificial intelligence for scientific discovery and engineering decision-making.</p>
+    <ul class="themes" aria-label="Core research themes">
+      <li>Multiscale &amp; multiphysics simulation</li>
+      <li>Machine learning for science</li>
+      <li>Agentic AI workflows</li>
+    </ul>
+  </section>
+
+  <!-- ============================== ABOUT ============================== -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About me</h2>
+    <div class="prose">
+      <p>I am a Chemical Engineering Ph.D. candidate at Purdue University working at the intersection of <strong>multiscale and multiphysics simulation, machine learning, and agentic AI workflows</strong> to accelerate scientific discovery and enable data-driven engineering decision-making.</p>
+      <p>My research integrates physics-based modeling across quantum, molecular, and continuum scales with evolutionary optimization, predictive machine learning, transformer architectures, and generative models. My current projects include autonomous molecular design, language-model-assisted chemical data pipelines, molecular structure elucidation from experimental spectra, and generative modeling of solvent configurations.</p>
+      <p>With an interdisciplinary background in mechanical and chemical engineering, I aim to develop intelligent computational frameworks that integrate physical principles, experimental data, and autonomous reasoning to solve complex engineering problems.</p>
+    </div>
+  </section>
+
+  <!-- ============================== RESEARCH INTERESTS ============================== -->
+  <section class="section" id="research" aria-labelledby="research-title">
+    <h2 id="research-title">Research interests</h2>
+    <div class="cards">
+      <article class="card glass"><h3>Multiscale &amp; multiphysics simulation</h3><p>Quantum chemistry, molecular dynamics, and continuum modeling.</p></article>
+      <article class="card glass"><h3>Machine learning for science</h3><p>Predictive models, transformers, and learned surrogates.</p></article>
+      <article class="card glass"><h3>Agentic AI &amp; autonomous workflows</h3><p>Integrating scientific tools, data, and automated reasoning.</p></article>
+      <article class="card glass"><h3>Computational molecular &amp; materials design</h3><p>Evolutionary exploration and molecular property evaluation.</p></article>
+      <article class="card glass"><h3>Generative modeling &amp; data intelligence</h3><p>Spectrum-to-structure elucidation and solvent configurations.</p></article>
+      <article class="card glass"><h3>Engineering optimization &amp; decision support</h3><p>Combining physics, data, and computational exploration.</p></article>
+    </div>
+  </section>
+
+  <!-- ============================== PUBLICATIONS ============================== -->
+  <section class="section" id="publications" aria-labelledby="publications-title">
+    <h2 id="publications-title">Publications</h2>
+    <ol class="pubs">
+      <li class="pub">
+        <span class="year soon">Coming in 2027</span>
+        <div>
+          <h3>Molecular Exploration with Genetic Algorithm for Stable Organic Radicals</h3>
+          <p class="authors"><strong>Y.-K. Liou</strong> and B. Savoie.</p>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year soon">Coming in 2027</span>
+        <div>
+          <h3>Molecular Signals to Structures: Structural Elucidation from Multi-Modal Experimental Spectroscopic Inputs</h3>
+          <p class="authors"><strong>Yun-Ke Liou</strong>, Andrew B. Schofield, Noah Vasconez, and Brett M. Savoie.</p>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2026</span>
+        <div>
+          <h3>Large Magnetoresistance in Tetracyanoquinodimethane (TCNQ) Charge-Transfer Complex of a Stable <i>S</i> = 1/2 Tetrazolinyl Radical</h3>
+          <p class="authors">H. Guo, H. Yeo, Z. Yang, C. Shu, <strong>Y.-K. Liou</strong>, B. Zhang, S.-N. Hsu, B. M. Savoie, Y. Guo, M. Pink, B. W. Boudouris, and A. Rajca.</p>
+          <p class="venue"><i>Journal of the American Chemical Society</i>, 148, 29966–29984.</p>
+          <a class="doi" href="https://doi.org/10.1021/jacs.6c05862" target="_blank" rel="noopener noreferrer">DOI: 10.1021/jacs.6c05862 <span aria-hidden="true">↗</span></a>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2024</span>
+        <div>
+          <h3>Scalable Carbon Black-Enabled Membranes for Sustainable Solar Membrane Desalination</h3>
+          <p class="authors">T.-H. Chou, J. Thomas, <strong>Y.-K. Liou</strong>, C.-L. Liu, and K.-L. Tung.</p>
+          <p class="venue"><i>Advanced Sustainable Systems</i>, 8, 2300461.</p>
+          <a class="doi" href="https://doi.org/10.1002/adsu.202300461" target="_blank" rel="noopener noreferrer">DOI: 10.1002/adsu.202300461 <span aria-hidden="true">↗</span></a>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2023</span>
+        <div>
+          <h3>Preparation of PVDF/PMMA Composite Membrane with Green Solvent for Seawater Desalination by Gap Membrane Distillation</h3>
+          <p class="authors">Y.-X. Lin, <strong>Y.-K. Liou</strong>, S. L. Lee, S.-Y. Chen, F.-T. Tao, T.-W. Cheng, and K.-L. Tung.</p>
+          <p class="venue"><i>Journal of Membrane Science</i>, 679, 121676.</p>
+          <a class="doi" href="https://doi.org/10.1016/j.memsci.2023.121676" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.memsci.2023.121676 <span aria-hidden="true">↗</span></a>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2023</span>
+        <div>
+          <h3>Aquaporin-Inspired Thin–Film Composite Nanofiltration Ceramic Hollow Fiber with the Modification of Arginine</h3>
+          <p class="authors">Y.-R. Lai, S. L. Lee, <strong>Y.-K. Liou</strong>, Y.-F. Lin, and K.-L. Tung.</p>
+          <p class="venue"><i>Journal of Membrane Science</i>, 121342.</p>
+          <a class="doi" href="https://doi.org/10.1016/j.memsci.2022.121342" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.memsci.2022.121342 <span aria-hidden="true">↗</span></a>
+        </div>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap"><span>Yun-Ke Liou &nbsp;·&nbsp; Purdue University</span>
+    <span><a href="https://scholar.google.com/citations?user=2ipsSm0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a> &nbsp;·&nbsp; <a href="https://github.com/ykliou37" target="_blank" rel="noopener noreferrer">GitHub</a></span></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
